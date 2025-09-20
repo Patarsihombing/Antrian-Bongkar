@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Antrian Driver</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <img src="logo.png" alt="Logo Perusahaan" class="logo">
+    <h1>PT Agrinesia Raya Medan</h1>
+    <p class="motto">Caring & Sharing</p>
+  </header>
+
+  <main class="container">
+    <h2>🚚 Form Pendaftaran Antrian</h2>
+    <form id="driverForm">
+      <label>Nama Driver</label>
+      <input type="text" id="namaDriver" required>
+
+      <label>No Plat Kendaraan</label>
+      <input type="text" id="plat" required>
+
+      <label>Jenis Barang</label>
+      <input type="text" id="jenisBarang" required>
+
+      <button type="submit">Daftar Antrian</button>
+    </form>
+    <p id="successMessage" style="color:green; display:none;">✅ Data berhasil disimpan!</p>
+  </main>
+
+  <script src="driver.js"></script>
+</body>
+</html>

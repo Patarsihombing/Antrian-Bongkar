@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <img src="logo.png" alt="Logo Perusahaan" class="logo">
+    <h1>PT Agrinesia Raya Medan</h1>
+    <p class="motto">Caring & Sharing</p>
+  </header>
+
+  <main class="container">
+    <h2>📋 Daftar Antrian</h2>
+    <div id="queueList" class="queue-list"></div>
+
+    <h3>📊 Export Data</h3>
+    <label>Dari: <input type="date" id="startDate"></label>
+    <label>Sampai: <input type="date" id="endDate"></label>
+    <button onclick="exportToCSV()">Export CSV</button>
+  </main>
+
+  <!-- Konfirmasi Selesai -->
+  <div id="confirmModal" class="modal">
+    <div class="modal-content">
+      <p>Apakah Anda yakin ingin menyelesaikan antrian ini?</p>
+      <button id="confirmYes">Ya</button>
+      <button id="confirmNo">Tidak</button>
+    </div>
+  </div>
+
+  <!-- Konfirmasi Panggil -->
+  <div id="callModal" class="modal">
+    <div class="modal-content">
+      <p>Panggil antrian ini?</p>
+      <button id="callYes">Ya</button>
+      <button id="callNo">Tidak</button>
+    </div>
+  </div>
+
+  <!-- Visual Panggilan -->
+  <div id="callVisualModal" class="modal">
+    <div class="modal-content">
+      <h2 id="callQueueNumber"></h2>
+      <p id="callDriverName"></p>
+      <p id="callDriverPlat"></p>
+      <p id="callDock"></p>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
